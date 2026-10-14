@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Apps Repository</title>
+    <!-- Link to the PWA manifest -->
+    <link rel="manifest" href="manifest.json" />
+    <!-- Font Awesome icons (open‑source) for navigation icons -->
+    <link rel="stylesheet" href="../node_modules/@fortawesome/fontawesome-free/css/all.min.css" />
+    <!-- Application styles -->
+    <link rel="stylesheet" href="style.css" />
+    <meta name="theme-color" content="#3b82f6" />
+  </head>
+  <body>
+    <!-- Header: fixed top bar with branding and search -->
+    <header class="top-bar">
+      <div class="logo">AI&nbsp;Repo</div>
+      <button class="theme-toggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+    </header>
+
+    <!-- Main content wrapper -->
+    <main>
+      <!-- Hero section -->
+      <section class="hero">
+        <h1>Discover, run and share AI apps</h1>
+        <p>Explore thousands of models and demos right from your device.</p>
+        <div class="search-container">
+          <input type="search" placeholder="Search apps…" aria-label="Search apps" />
+          <button class="search-btn" aria-label="Search">
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- Filter button for mobile: toggles bottom sheet -->
+      <button class="filter-toggle" aria-label="Filters">
+        <i class="fas fa-sliders-h"></i>
+      </button>
+
+      <!-- Grid of app cards -->
+      <section class="cards-grid">
+        <!-- Example cards: in a real app these would be generated dynamically -->
+        <article class="card">
+          <div class="card-thumb"></div>
+          <h2>StyleGAN Art</h2>
+          <p>Generate artistic faces using StyleGAN.</p>
+          <div class="card-meta">
+            <span><i class="fas fa-star"></i> 1.2k</span>
+            <span><i class="fas fa-code-branch"></i> 45</span>
+          </div>
+          <button class="run-btn">Run</button>
+        </article>
+        <article class="card">
+          <div class="card-thumb"></div>
+          <h2>ChatBot</h2>
+          <p>A conversational agent built on a transformer model.</p>
+          <div class="card-meta">
+            <span><i class="fas fa-star"></i> 900</span>
+            <span><i class="fas fa-code-branch"></i> 32</span>
+          </div>
+          <button class="run-btn">Run</button>
+        </article>
+        <article class="card">
+          <div class="card-thumb"></div>
+          <h2>Image Classifier</h2>
+          <p>Classify images into 1 000 categories using ResNet.</p>
+          <div class="card-meta">
+            <span><i class="fas fa-star"></i> 700</span>
+            <span><i class="fas fa-code-branch"></i> 19</span>
+          </div>
+          <button class="run-btn">Run</button>
+        </article>
+        <!-- Additional cards omitted for brevity -->
+      </section>
+    </main>
+
+    <!-- Bottom navigation bar for mobile -->
+    <nav class="bottom-nav">
+      <a href="#" class="nav-item active" aria-label="Home">
+        <i class="fas fa-home"></i>
+        <span>Home</span>
+      </a>
+      <a href="#" class="nav-item" aria-label="Search">
+        <i class="fas fa-search"></i>
+        <span>Search</span>
+      </a>
+      <a href="#" class="nav-item" aria-label="Publish">
+        <i class="fas fa-upload"></i>
+        <span>Publish</span>
+      </a>
+      <a href="#" class="nav-item" aria-label="Profile">
+        <i class="fas fa-user"></i>
+        <span>Profile</span>
+      </a>
+    </nav>
+
+    <!-- Bottom sheet for filters -->
+    <aside class="filter-sheet" aria-hidden="true">
+      <header>
+        <h3>Filters</h3>
+        <button class="close-sheet" aria-label="Close filters">
+          <i class="fas fa-times"></i>
+        </button>
+      </header>
+      <div class="sheet-content">
+        <form>
+          <label>
+            Category
+            <select>
+              <option>All</option>
+              <option>Vision</option>
+              <option>Language</option>
+              <option>Audio</option>
+            </select>
+          </label>
+          <label>
+            License
+            <select>
+              <option>Any</option>
+              <option>MIT</option>
+              <option>Apache 2.0</option>
+              <option>GPL v3</option>
+            </select>
+          </label>
+          <label>
+            Sort by
+            <select>
+              <option>Popular</option>
+              <option>Latest</option>
+            </select>
+          </label>
+          <button type="submit" class="apply-btn">Apply</button>
+        </form>
+      </div>
+    </aside>
+
+    <!-- Application scripts -->
+    <script src="script.js"></script>
+  </body>
+</html>

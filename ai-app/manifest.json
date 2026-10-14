@@ -1,0 +1,52 @@
+{
+  "name": "AI Apps Repository",
+  "short_name": "AIRepo",
+  "description": "Discover, run and share AI applications.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay"],
+  "theme_color": "#3b82f6",
+  "background_color": "#ffffff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Publish App",
+      "short_name": "Publish",
+      "description": "Upload a new AI application",
+      "url": "/publish",
+      "icons": [
+        {
+          "src": "icons/upload.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "My Profile",
+      "short_name": "Profile",
+      "description": "View your profile and starred apps",
+      "url": "/profile",
+      "icons": [
+        {
+          "src": "icons/profile.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
